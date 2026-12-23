@@ -1,6 +1,10 @@
 return {
 	StartingCoins = 50,
 	DiscoveryCost = 25,
+	CoinValue = 1,
+	CoinRespawnSeconds = 30,
+	AutosaveSeconds = 60,
+	DataStoreName = "SquishyWorldPlayerData_v1",
 
 	Rarities = {
 		{ Name = "Common", Weight = 55, Color = Color3.fromRGB(176, 176, 176) },
